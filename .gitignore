@@ -1,0 +1,9 @@
+.venv
+.env
+__pycache__/
+working_bot.py
+working_utils.py
+test.py
+token.txt
+twitter_credentials.json
+session.tw_session
