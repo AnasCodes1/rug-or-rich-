@@ -2,6 +2,12 @@
 
 An advanced Telegram bot that monitors new Solana tokens and identifies potential gems using comprehensive security analysis and scam detection algorithms.
 
+## 📸 Live in Action
+
+![Rug or Rich live channel screenshot](./Screenshot.png)
+
+*Live scans from the [Rug or Rich](https://t.me/Rug_orRich) Telegram channel — real-time security scoring on newly launched Solana tokens.*
+
 ## 🚀 Features
 
 ### 🛡️ Advanced Security Analysis
@@ -134,6 +140,8 @@ SHOW_DETAILED_ANALYSIS = True  # Full security breakdown
 - Validates contract ownership status
 
 ## 📈 Message Format Example
+
+Each alert includes network, price, market cap, liquidity, volume, and a full security breakdown with a 0-100 score — see the [live screenshot above](#-live-in-action) for a real example.
 
 ```
 💎 POTENTIAL GEM DETECTED! 💎
